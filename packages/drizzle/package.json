@@ -30,9 +30,9 @@
     "push": "vp exec drizzle-kit push"
   },
   "dependencies": {
-    "@libsql/client": "^0.17.3",
     "dotenv": "^17.4.2",
-    "drizzle-orm": "^0.45.2"
+    "drizzle-orm": "^0.45.2",
+    "postgres": "^3.4.8"
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",

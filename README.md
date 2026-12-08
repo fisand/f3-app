@@ -23,6 +23,16 @@ F3-App is your one-stop shop for kickstarting a modern web application with all 
 2. Run `vp install`
 3. Start coding like there's no tomorrow!
 
+### Neon PostgreSQL
+
+The API, Remix, and TanStack apps share the Neon database. Keep `DATABASE_URL` (pooled) and
+`DATABASE_URL_UNPOOLED` (direct) in the workspace root `.env` or provide them through the server
+environment. Refresh the local file from the linked Neon branch with
+`neon env pull --service postgres --file .env`.
+
+Use `vp run db#db:deploy` to initialize the application tables on a new PostgreSQL database.
+Prisma manages the shared tables, and Drizzle uses the same `User` and `Post` schema.
+
 ## 📋 Todo List (Because Even Awesome Projects Have Room for Improvement)
 
 - [x] ~~Replace Next.js with Vite React (✨ Done! Who needs server-side rendering anyway?)~~ sometimes we need ssr

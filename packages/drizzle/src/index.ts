@@ -1,8 +1,14 @@
-import 'dotenv/config'
+import { existsSync } from 'node:fs'
 
-import { drizzle } from 'drizzle-orm/libsql'
+import { config } from 'dotenv'
+import { drizzle } from 'drizzle-orm/postgres-js'
 
-const db = drizzle(process.env.DB_FILE_NAME!)
+config({
+  path: existsSync('../../pnpm-workspace.yaml') ? ['.env', '../../.env'] : '.env',
+  quiet: true,
+})
+
+const db = drizzle(process.env.DATABASE_URL!)
 
 export { db }
 

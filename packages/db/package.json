@@ -33,7 +33,8 @@
     "studio": "vp exec prisma studio"
   },
   "dependencies": {
-    "@prisma/client": "^6.19.3"
+    "@prisma/client": "^6.19.3",
+    "dotenv": "^17.4.2"
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",

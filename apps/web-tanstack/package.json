@@ -14,7 +14,7 @@
     "build": "vp run drizzle#build && vp build",
     "dev": "vp dev",
     "lint": "vp lint .",
-    "preview": "DB_FILE_NAME=file:../../packages/drizzle/src/db/sqlite3.db node .output/server/index.mjs",
+    "preview": "node .output/server/index.mjs",
     "start": "node .output/server/index.mjs"
   },
   "dependencies": {
